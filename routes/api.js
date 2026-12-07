@@ -4,9 +4,8 @@ const router = express.Router();
 const komikController = require ("../controller/komikController");
 const userController = require ("../controller/userController");
 const authMiddleware = require ("../middleware/authMiddleware");
-const komik = require("../models/komik");
 
-routee.post("/register", userController.register);
+router.post("/register", userController.register);
 router.post("/login", userController.login);
 
 //Public
