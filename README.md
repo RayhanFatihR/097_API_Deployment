@@ -1,20 +1,21 @@
 Register
-<img width="961" height="1079" alt="image" src="https://github.com/user-attachments/assets/8ba1943e-7615-4058-a49b-e5890b7096ec" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/5a82d635-b5cd-4cfe-bff6-47301e7d9ff4" />
 
 Login 
-<img width="944" height="1079" alt="image" src="https://github.com/user-attachments/assets/be908c37-7d92-4d0a-9910-094c8b000816" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/ddfaef13-4f50-46b5-bd4b-4445b9c855e3" />
 
 Create Komik
-<img width="958" height="1079" alt="image" src="https://github.com/user-attachments/assets/44302a36-03e5-4459-9a06-875f8c19fe77" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/376a3e12-f156-42fe-a343-70e8066e4805" />
 
 Get Komik
-<img width="952" height="1079" alt="image" src="https://github.com/user-attachments/assets/2d8a909b-2ea7-4c94-ad80-99ed3c14112e" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/29b1cdd6-e4be-433c-bfda-ec4721010eef" />
 
 Get by ID 
-<img width="957" height="1079" alt="image" src="https://github.com/user-attachments/assets/be899c47-96a1-468f-87b3-42077aca60e4" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/503df478-5f65-4916-89df-b8f8b063b818" />
 
 Put Komik
-<img width="956" height="1079" alt="image" src="https://github.com/user-attachments/assets/b8f2bac6-a404-4dfe-a6ee-10d6aed32d75" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/5a946894-d7e5-45f4-b7bf-fc1dbb775726" />
 
 Delete Komik
-<img width="958" height="1078" alt="image" src="https://github.com/user-attachments/assets/3327c981-a864-4315-9cd9-4b87b0de4fbf" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/7a771383-09c9-4b45-bf2a-a4eb659021f3" />
+
